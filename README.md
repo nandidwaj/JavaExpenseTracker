@@ -1,0 +1,3 @@
+This project is a simple console-based personal finance management application developed using Java. It enables users to record income and expense transactions, view transaction history, and monitor their current financial balance through an interactive menu-driven system.
+
+The project demonstrates core Java programming concepts including Object-Oriented Programming (OOP), classes and objects, collections framework (ArrayList), user input handling with Scanner, conditional logic, loops, and business logic implementation. It is designed as a beginner-friendly project to showcase practical Java development skills in building a real-world application.
